@@ -23,35 +23,35 @@ You will need a JDK supported by the Spring Boot release you choose, a code edit
 
 | Chapter | Topic | Status |
 |---|---|---|
-| 00 | [Java, HTTP, and terminal basics](chapters/00-prerequisites-java-http-and-terminal.md) | Complete |
-| 01 | [Spring and Spring Boot overview](chapters/01-spring-and-spring-boot-overview.md) | Complete |
-| 02 | [Create and run your first application](chapters/02-create-and-run-your-first-application.md) | Complete |
-| 03 | [Project files, packages, and build tools](chapters/03-project-files-packages-and-build-tools.md) | Complete |
-| 04 | [Inversion of control and dependency injection](chapters/04-inversion-of-control-and-dependency-injection.md) | Complete |
-| 05 | [Configuration properties and profiles](chapters/05-configuration-properties-and-profiles.md) | Complete |
-| 06 | [HTTP and REST API basics](chapters/06-http-and-rest-api-basics.md) | Complete |
-| 07 | [Controllers, routes, and request parameters](chapters/07-controllers-routes-and-request-parameters.md) | Complete |
-| 08 | [JSON, DTOs, and response design](chapters/08-json-dtos-and-response-design.md) | Complete |
-| 09 | [Input validation and user-friendly errors](chapters/09-input-validation-and-user-friendly-errors.md) | Complete |
-| 10 | [Exception handling and API error format](chapters/10-exception-handling-and-api-error-format.md) | Complete |
-| 11 | [Services, business rules, and layering](chapters/11-services-business-rules-and-layering.md) | Complete |
-| 12 | [SQL basics and data modeling](chapters/12-sql-database-basics-and-data-modeling.md) | Complete |
-| 13 | [JPA entities and Spring Data repositories](chapters/13-jpa-entities-and-spring-data-repositories.md) | Complete |
-| 14 | [Queries, pagination, and sorting](chapters/14-queries-pagination-and-sorting.md) | Complete |
-| 15 | [Transactions and data integrity](chapters/15-transactions-and-data-integrity.md) | Complete |
-| 16 | [Schema migrations and database environments](chapters/16-schema-migrations-and-database-environments.md) | Complete |
-| 17 | [Authentication, passwords, and Spring Security](chapters/17-authentication-passwords-and-spring-security.md) | Complete |
-| 18 | [Authorization, roles, CORS, and CSRF](chapters/18-authorization-roles-cors-and-csrf.md) | Complete |
-| 19 | [Testing Java services and web APIs](chapters/19-testing-java-services-and-web-apis.md) | Complete |
-| 20 | [API documentation and versioning](chapters/20-api-documentation-and-versioning.md) | Complete |
-| 21 | [Calling other APIs, timeouts, and retries](chapters/21-calling-other-apis-timeouts-and-retries.md) | Complete |
-| 22 | [File uploads and static resources](chapters/22-file-uploads-and-static-resources.md) | Complete |
-| 23 | [Scheduled tasks and background jobs](chapters/23-scheduled-tasks-and-background-jobs.md) | Complete |
-| 24 | [Logging, Actuator, health, and observability](chapters/24-logging-actuator-health-and-observability.md) | Complete |
-| 25 | [Build JARs, Docker, and deployment](chapters/25-build-jars-docker-and-deployment.md) | Complete |
-| 26 | [Capstone: build a complete REST API](chapters/26-capstone-build-a-complete-rest-api.md) | Complete |
-| 27 | [Practice exercises, challenges, and solutions](chapters/27-practice-exercises-challenges-and-solutions.md) | Complete |
-| 28 | [Glossary, troubleshooting, and next steps](chapters/28-glossary-troubleshooting-and-next-steps.md) | Complete |
+| 00 | [Java, HTTP, and terminal basics](notes/00-prerequisites-java-http-and-terminal.md) | Complete |
+| 01 | [Spring and Spring Boot overview](notes/01-spring-and-spring-boot-overview.md) | Complete |
+| 02 | [Create and run your first application](notes/02-create-and-run-your-first-application.md) | Complete |
+| 03 | [Project files, packages, and build tools](notes/03-project-files-packages-and-build-tools.md) | Complete |
+| 04 | [Inversion of control and dependency injection](notes/04-inversion-of-control-and-dependency-injection.md) | Complete |
+| 05 | [Configuration properties and profiles](notes/05-configuration-properties-and-profiles.md) | Complete |
+| 06 | [HTTP and REST API basics](notes/06-http-and-rest-api-basics.md) | Complete |
+| 07 | [Controllers, routes, and request parameters](notes/07-controllers-routes-and-request-parameters.md) | Complete |
+| 08 | [JSON, DTOs, and response design](notes/08-json-dtos-and-response-design.md) | Complete |
+| 09 | [Input validation and user-friendly errors](notes/09-input-validation-and-user-friendly-errors.md) | Complete |
+| 10 | [Exception handling and API error format](notes/10-exception-handling-and-api-error-format.md) | Complete |
+| 11 | [Services, business rules, and layering](notes/11-services-business-rules-and-layering.md) | Complete |
+| 12 | [SQL basics and data modeling](notes/12-sql-database-basics-and-data-modeling.md) | Complete |
+| 13 | [JPA entities and Spring Data repositories](notes/13-jpa-entities-and-spring-data-repositories.md) | Complete |
+| 14 | [Queries, pagination, and sorting](notes/14-queries-pagination-and-sorting.md) | Complete |
+| 15 | [Transactions and data integrity](notes/15-transactions-and-data-integrity.md) | Complete |
+| 16 | [Schema migrations and database environments](notes/16-schema-migrations-and-database-environments.md) | Complete |
+| 17 | [Authentication, passwords, and Spring Security](notes/17-authentication-passwords-and-spring-security.md) | Complete |
+| 18 | [Authorization, roles, CORS, and CSRF](notes/18-authorization-roles-cors-and-csrf.md) | Complete |
+| 19 | [Testing Java services and web APIs](notes/19-testing-java-services-and-web-apis.md) | Complete |
+| 20 | [API documentation and versioning](notes/20-api-documentation-and-versioning.md) | Complete |
+| 21 | [Calling other APIs, timeouts, and retries](notes/21-calling-other-apis-timeouts-and-retries.md) | Complete |
+| 22 | [File uploads and static resources](notes/22-file-uploads-and-static-resources.md) | Complete |
+| 23 | [Scheduled tasks and background jobs](notes/23-scheduled-tasks-and-background-jobs.md) | Complete |
+| 24 | [Logging, Actuator, health, and observability](notes/24-logging-actuator-health-and-observability.md) | Complete |
+| 25 | [Build JARs, Docker, and deployment](notes/25-build-jars-docker-and-deployment.md) | Complete |
+| 26 | [Capstone: build a complete REST API](notes/26-capstone-build-a-complete-rest-api.md) | Complete |
+| 27 | [Practice exercises, challenges, and solutions](notes/27-practice-exercises-challenges-and-solutions.md) | Complete |
+| 28 | [Glossary, troubleshooting, and next steps](notes/28-glossary-troubleshooting-and-next-steps.md) | Complete |
 
 ## Learning outcomes
 
@@ -59,7 +59,7 @@ By the end of the course, you should be able to generate and run a Spring Boot p
 
 ## Capstone project
 
-The course builds toward a reading-list API. The finished application should let clients create, view, search, update, and delete books; validate input; persist records in a relational database; return consistent errors; protect write operations; include automated tests and API documentation; and expose a safe health check. [Chapter 26](chapters/26-capstone-build-a-complete-rest-api.md) provides the implementation plan and final verification checklist.
+The course builds toward a reading-list API. The finished application should let clients create, view, search, update, and delete books; validate input; persist records in a relational database; return consistent errors; protect write operations; include automated tests and API documentation; and expose a safe health check. [Chapter 26](notes/26-capstone-build-a-complete-rest-api.md) provides the implementation plan and final verification checklist.
 
 ## How examples and exercises work
 
